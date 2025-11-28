@@ -1,4 +1,3 @@
-# How to Use Notion for Daily Task Management
 A Beginner-Friendly Quick Start Guide
 
 Notion is an all-in-one customizable workspace for your daily productivity and organization. It allows you to manage your tasks, notes, plans, and projects all in one place. Which makes it a handful tool for someone who wants to maintain and organized their daily workflow.
