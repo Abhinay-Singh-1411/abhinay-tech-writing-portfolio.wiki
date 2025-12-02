@@ -93,10 +93,14 @@ Editing helps remove mistakes, add text, and improve flow.
 After exporting, your video is ready to upload to YouTube.
 ## Creating a YouTube Channel
 Once your video is finished and ready to upload. It's time to create a Youtube account if you don't have not created one before.
+![YouTube Homepage](https://github.com/Abhinay-Singh-1411/abhinay-tech-writing-portfolio/blob/main/youtube%20homescreen.png)
+
 ### Steps to Create a Channel
 1. Go to https://www.youtube.com
 2. Click **Sign in** and log in with your Google account.
 3. Click your profile icon (top right).
+![create a channel](https://github.com/Abhinay-Singh-1411/abhinay-tech-writing-portfolio/blob/main/create%20a%20channel.png)
+
 4. Select **Create a Channel**.
 5. Enter a channel name and upload a profile picture if desired.
 
@@ -104,17 +108,22 @@ Your channel is now created.
 ## Uploading a Video to YouTube
 Once the account is created. It is time to upload the video that you have recorded.
 ### Steps to Upload
+![drag and drop](https://github.com/Abhinay-Singh-1411/abhinay-tech-writing-portfolio/blob/main/drag%20and%20drop.png)
+
 1. Log in to YouTube.
 2. Click the **Create (+)** button in the top-right corner.
 3. Select **Upload Video**.
 4. Drag and drop your MP4 file or click **Select files**.
 5. Enter the video title and description.
+![enter title ](https://github.com/Abhinay-Singh-1411/abhinay-tech-writing-portfolio/blob/main/steps%20to%20upload.png)
+
 6. Choose a thumbnail (or upload a custom image).
 7. Select the audience (`Yes/No — for kids`).
 
 Do not close your browser during upload as it can restart the uploading process or sometime even cancel it.
 
 ## Publishing & Visibility Settings
+![visibility](https://github.com/Abhinay-Singh-1411/abhinay-tech-writing-portfolio/blob/main/visiblility%20settings.png)
 
 | Visibility Option | Meaning |
 |--------------------|---------|
@@ -136,6 +145,8 @@ Example tags for a tutorial:
 
 ### Thumbnail Tips
 Thumbnails are the images that accurately helps user to identify what your content is about and act as an anchor for them to watch your content.
+![Thumbnail](https://github.com/Abhinay-Singh-1411/abhinay-tech-writing-portfolio/blob/main/thumbnail.png)
+
 - Use simple text + image
 - High contrast colors
 - Face and reaction expressions work well
