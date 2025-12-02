@@ -37,11 +37,12 @@ You can use Notion on any device: Windows, macOS, Android, iOS, or directly in a
 | iOS | Available on Apple App Store |
 
 ### Installation Steps (Desktop)
+![Notion download page](https://github.com/Abhinay-Singh-1411/abhinay-tech-writing-portfolio/blob/main/notion%20install%20page.png)
 1. Open any browser in your device. Visit the Notion website.
 2. Download the installer for Windows or macOS.
 3. Run the installer and follow the on-screen instructions to do the setup.
 4. Once done. Open and sign in using your Google, Apple, or email account.
-![Notion download page](https://github.com/Abhinay-Singh-1411/abhinay-tech-writing-portfolio/blob/main/notion%20install%20page.png)
+
 
 
 ### Installation Steps (Mobile)
