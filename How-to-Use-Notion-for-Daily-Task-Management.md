@@ -63,6 +63,9 @@ Before building a task management system, it’s important to understand the bas
 | **Blocks** | Individual content elements such as text, headings, checkboxes, images, lists. |
 | **Databases** | Structured information tables similar to spreadsheets, but more powerful and visual. |
 | **Views** | Different ways to display the same database (Table, Board, List, Calendar, Timeline). |
+  
+![Homescreen](https://github.com/Abhinay-Singh-1411/abhinay-tech-writing-portfolio/blob/main/homepage%20.png)
+
 
 ### Why Use Databases for Tasks?
 Using a database allows you to do:
@@ -71,6 +74,8 @@ Using a database allows you to do:
 - Visualize tasks across different layouts for better visual experience
 
 ## Creating Your First Task Database
+![inline table](https://github.com/Abhinay-Singh-1411/abhinay-tech-writing-portfolio/blob/main/inline%20table.png)
+
 
 Follow these steps to create a simple task tracking table:
 
@@ -125,6 +130,7 @@ A Kanban board helps you visualize tasks based on progress (like Trello). It all
 7. Drag tasks between columns to update progress.
 
 ### Your Kanban View Example
+![Kanban view](https://github.com/Abhinay-Singh-1411/abhinay-tech-writing-portfolio/blob/main/kanban%20board.png)
 
 | To Do | In Progress | Completed |
 |-------|-------------|------------|
@@ -135,6 +141,7 @@ This visual approach helps you quickly understand what needs attention and track
 ## Using Templates
 
 Notion provides built-in templates that can help you start faster without building everything from scratch.
+![Template](https://github.com/Abhinay-Singh-1411/abhinay-tech-writing-portfolio/blob/main/template.png)
 
 ### How to Use a Template
 
