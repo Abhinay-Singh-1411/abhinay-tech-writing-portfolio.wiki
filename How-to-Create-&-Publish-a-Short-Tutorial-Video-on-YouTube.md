@@ -10,6 +10,30 @@ By the end of this guide, you will be able to:
 - Edit the video using basic tools
 - Create a YouTube channel (if you don’t already have one)
 - Upload and publish your video with the right settings
+## Table of Contents
+
+- [Introduction](#introduction)
+- [Planning Your Tutorial Video](#planning-your-tutorial-video)
+  - [Steps to Plan](#steps-to-plan)
+  - [Example Mini-Script](#example-mini-script)
+- [Recording the Video](#recording-the-video)
+  - [Tips for Good Recording](#tips-for-good-recording)
+  - [How to Record Using a Phone](#how-to-record-using-a-phone)
+- [Editing the Video](#editing-the-video)
+  - [Recommended Free Editing Tools](#recommended-free-editing-tools)
+  - [Basic Editing Steps](#basic-editing-steps)
+- [Creating a YouTube Channel](#creating-a-youtube-channel)
+  - [Steps to Create a Channel](#steps-to-create-a-channel)
+- [Uploading a Video to YouTube](#uploading-a-video-to-youtube)
+  - [Steps to Upload](#steps-to-upload)
+- [Publishing & Visibility Settings](#publishing--visibility-settings)
+  - [Final Steps](#final-steps)
+- [Adding Thumbnails & Tags](#adding-thumbnails--tags)
+  - [What Are Tags?](#what-are-tags)
+  - [Thumbnail Tips](#thumbnail-tips)
+- [Tips for Better Videos](#tips-for-better-videos)
+- [Troubleshooting](#troubleshooting)
+- [Conclusion](#conclusion)
 
 ## Planning Your Tutorial Video
 
