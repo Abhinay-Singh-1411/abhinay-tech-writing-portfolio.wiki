@@ -1,5 +1,3 @@
-# Zunoy Uptime: Technical Product Documentation
-
 ## Table of Contents
 
 *   [Brief Overview](#brief-overview)
@@ -13,7 +11,8 @@
 ## Brief Overview
 Zunoy Uptime is a comprehensive **Monitor**ing and **Incident** Management platform that provides real-time availability tracking for websites, APIs, and network infrastructure. It enables teams to detect service disruptions, automate status updates, and manage incident response workflows through a centralized dashboard. \ Zunoy Uptime is a comprehensive **Monitoring** and **Incident** management platform that facilitates 
 
-![Zunoy Uptime Dashboard Screenshot](image_link_placeholder_dashboard)
+![Zunoy Uptime Dashboard Screenshot](https://github.com/Abhinay-Singh-1411/abhinay-tech-writing-portfolio/blob/main/zunoy_architecture.png)
+
 *Figure 1: Zunoy Uptime Dashboard Overview*
 
 > **Pro-Tip:** The Zunoy Uptime dashboard provides a centralized view of all configured monitors, their current status, and historical performance data. Regularly reviewing this dashboard can help identify trends and proactively address potential issues.
@@ -77,7 +76,8 @@ Zunoy Uptime sends detailed **Incident** data to configured webhook endpoints. A
 
 *   **Platform**: Mobile application (iOS/Android) for on-the-go **Monitor**ing and **Incident** Management.
 
-![Zunoy Uptime System Architecture](image_link_placeholder_architecture)
+![Zunoy Uptime System Architecture](https://github.com/Abhinay-Singh-1411/abhinay-tech-writing-portfolio/blob/main/zunoy_dashboard_screenshot.png)
+
 *Figure 2: Zunoy Uptime System Architecture Overview*
 
 ## Troubleshooting
