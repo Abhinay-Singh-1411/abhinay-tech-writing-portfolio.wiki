@@ -1,3 +1,4 @@
+> This documentation is for a technical writing portfolio display and is not related to company's official documentation.
 ## Table of Contents
 
 *   [Brief Overview](#brief-overview)
