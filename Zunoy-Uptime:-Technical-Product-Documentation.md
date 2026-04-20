@@ -9,44 +9,43 @@
 *   [Troubleshooting](#troubleshooting)
 
 ## Brief Overview
-Zunoy Uptime is a comprehensive **Monitoring** and **Incident** management platform that facilitates tracking of real-time availability of websites, APIs, and network infrastructure. Its centralized dashboard enables teams to detect service disruptions, automate status updates, and manage incident response workflows.
-
+Zunoy Uptime provides a **Monitoring** and **Incident** management platform that facilitates real-time availability of websites, APIs, and network infrastructure. It contains a centralized dashboard that enables teams to manage incident response, automate status updates, and detect service disruptions.
 ![Zunoy Uptime Dashboard](https://github.com/Abhinay-Singh-1411/abhinay-tech-writing-portfolio/blob/main/zunoy_dashboard_screenshot.png)
 
-*Figure 1: Zunoy Uptime Dashboard Overview*
+*Figure 1: Overview of Zunoy Uptime dashboard*
 
-> **Pro-Tip:** The Zunoy Uptime dashboard provides a centralized view of all configured monitors, their current status, and historical performance data. Regularly reviewing this dashboard can help identify trends and proactively address potential issues.
+> **Pro-Tip**: The Uptime dashboard provides the current status and historical performance data of all configured monitors in a centralized view.
 
 ## Core Capabilities
 
-| Capability | Technical Description |
+| Capability | Description(Technical) |
 | :--- | :--- |
-| **Multi-Protocol Monitoring** | Supports `HTTPS`, `TCP/UDP` ports, `ICMP` (Ping), and Heartbeat (Cron job) **Monitor**ing to ensure service availability across the stack. |
-| **Keyword Verification** | Scans HTTP responses for specific string presence or absence to validate application logic and content delivery. |
-| **SSL/TLS Management** | **Monitor**s certificate validity and expiration dates, providing automated alerts prior to expiration to prevent security lapses. |
-| **Global Monitoring Network** | Executes health checks from multiple geographic regions to identify localized outages and minimize false positives. |
-| **Automated Status Pages** | Generates public or private status pages with custom branding to communicate real-time service health and **Incident** history to stakeholders. |
-| **Incident Management** | Provides structured workflows for **Incident** logging, responder assignment, and post-mortem documentation. |
-| **Maintenance Scheduling** | Allows users to define maintenance windows that suppress alerts and update status pages during planned downtime. |
+| **Monitoring multi-protocol** | Ensure availability of service across the stack by supporting `HTTPS`, `TCP/UDP` ports, `ICMP` (Ping), and Heartbeat (Cron job). |
+| **Keyword Verification** | It scans for HTTP responses for the presence or absence of a specific string to validate application logic and delivery of content. |
+| **SSL/TLS Management** | **Monitors** expiration dates and certificate validation while providing automated alerts before expiration to prevent security lapses. |
+| **Network Global Monitoring** | To minimize false positives and identify localized outages, it performs health checks from multiple geographic regions. |
+| **Automated Status Pages** | Generates public or private status pages with custom branding to report real-time service health and **Incident** history to stakeholders. |
+| **Incident Management** | Provides the structure workflow for **Incident** logging, responder assignment, and post-mortem documentation. |
+| **Maintenance Scheduling** | Allows users to define maintenance windows that suppress alerts and update the status pages during downtime. |
 | **Diagnostic Logging** | Captures full HTTP response headers and performance metrics for root cause analysis during service failures. |
 
 ## Prerequisites
 
-Before utilizing Zunoy Uptime, users must ensure the following:
+Kindly ensure the following before starting with Zunoy Uptime:
 
-*   An active Zunoy account with appropriate access permissions.
-*   Identified target URLs, IP addresses, or port numbers for **Monitor**ing.
-*   Necessary administrative access to configure integration channels (e.g., Slack, email servers, webhook endpoints).
-*   Understanding of desired **Monitor**ing intervals and alert thresholds.
+*   Make sure you have a Zunoy account active with proper access permissions.
+*   For monitoring, you should have identified target URLs, UP address, or port numbers.
+*   Configure integration channels like Slack, email servers, and webhook endpoints with necessary administrative access.
+*   Have an understanding of desired **Monitoring** intervals and alert thresholds.
 
-> **Important:** Ensure all necessary firewall rules are configured to allow Zunoy's monitoring probes to access your services. Refer to the Zunoy network configuration guide for specific IP ranges.
+> **Important:** Make sure necessary firewall rules are all configured to allow Zunoy's monitoring probes to access your services. Refer to the Zunoy network configuration guide for specific IP ranges.
 
 ## Getting Started
 
-1.  **Configure Monitors**: Define the target URL, IP address, or port. Select the **Monitor**ing protocol (e.g., `HTTPS`, `Ping`) and set the check frequency (ranging from 30 seconds to 5 minutes depending on the plan).
-2.  **Establish Alerting Channels**: Integrate notification services such as Email, SMS, Slack, or Webhooks to ensure immediate delivery of downtime alerts to the relevant team members.
-3.  **Deploy Status Pages**: Create a status page to aggregate **Monitor** data. Map a custom domain and configure subscriber notifications to automate stakeholder communication during **Incident**s.
-4.  **Define Maintenance Windows**: Schedule planned downtime in advance to pause **Monitor**ing checks and notify users, preventing unnecessary alert fatigue.
+1. **Configure Monitors**: Based on your plan, set the check frequency (range it from 30 seconds to 5 minutes), then paste the target URL, IP address, or port, and then select the **monitoring** protocol.
+2. **Establishing Alert Channels**: To ensure immediate delivery of downtime alerts to the relevant team members, integrate notification services like Email, SMS, Slack, or Webhooks.
+3. **Deploy Status Pages**: To automate stakeholder communication, first create a status page to have aggregate **monitor** data, then map a custom domain to configure subscriber notification.
+4. **Defining Maintenance Windows**: Schedule a planned downtime to prevent unnecessary alert fatigue by pausing **monitoring** checks and notifying users.
 
 ## Technical Ecosystem / Integrations
 
