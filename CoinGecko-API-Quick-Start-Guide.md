@@ -1,13 +1,16 @@
-## A getting started guide of CoinGecko API
+## Getting started with the CoinGecko API
 
 ### Overview
-This guide is an introduction to accessing cryptocurrency market data by using the CoinGecko API. We will focus on the `/coins/markets` endpoint specifically, which delivers comprehensive information of market for various cryptocurrencies. This endpoint is invaluable for developers who are building applications that require real-time historical cryptocurrency market data, which offers a robust foundation for various financial tools and analyses.
+
+This guide covers the `/coins/markets` endpoint, which returns market data for cryptocurrencies: price, market cap, volume, supply, and more. It's useful for any application that needs current or historical crypto pricing data.
 
 ### Prerequisites
-To follow, you need a web browser or tool capable of making HTTP requests like [Postman](https://www.postman.com/) or `cURL`.
 
-### The (cross-platform) request
-Send a GIT request to the following URL to retrieve market data for Bitcoin. This fetches the data for Bitcoin in USD. Here `vs_currency` parameter specifies the currency to compare against, and `ids` parameter filters for specific cryptocurrencies.
+A web browser or an HTTP client such as [[Postman](https://www.postman.com/)](https://www.postman.com/) or `cURL`.
+
+### Making the request
+
+Send a GET request to the URL below to fetch Bitcoin's market data in USD. The `vs_currency` parameter sets the currency to compare against, and `ids` filters for specific coins.
 
 #### macOS/Linux (Bash)
 
@@ -22,51 +25,51 @@ curl.exe -Method GET "https://api.coingecko.com/api/v3/coins/markets?vs_currency
 ```
 
 ### Response
-You will receive a JSON array containing one or more cryptocurrency objects upon a successful request. The structure is designed for easy parsing and integration where each object will provide detailed market data,including pricing, market capitalization, and historical performance metrices.
+
+A successful request returns a JSON array, with one object per cryptocurrency. Each object includes fields for pricing, market cap, and historical performance.
 
 ![response image](https://github.com/Abhinay-Singh-1411/abhinay-tech-writing-portfolio/blob/main/coingecko_api_response.png)
 
 ### Tip
 
-> For future queries and data lookups, always use the `id` field (e.g, `bitcoin`) rather than the `name` or `symbol` when integrating the API data in your application. Even if cryptocurrency's name or symbol changes, `id` will act as a stable and unique identifier that will ensure accuracy and consistency.
+> Use the `id` field (for example, `bitcoin`) to look up or store a cryptocurrency, not the `name` or `symbol`. A coin's name or symbol can change; its `id` doesn't.
 
+## Parameter reference
 
-## Parameter Reference Table
-
-| Field Name | Data Type | Description |
+| Field name | Data type | Description |
 |---|---|---|
 | `id` | String | Unique identifier for the cryptocurrency on CoinGecko. |
 | `symbol` | String | Symbol of the cryptocurrency (e.g., `btc` for Bitcoin). |
 | `name` | String | Full name of the cryptocurrency (e.g., `Bitcoin`). |
-| `image` | String | Cryptocurrency's image/logo URL |
-| `current_price` | Number | Current market price of the cryptocurrency. Can be integer or float. |
-| `market_cap` | Number | Total market capitalization of the cryptocurrency. Can be integer or float. |
-| `market_cap_rank` | Number | Current rank of the cryptocurrency by market capitalization. Can be integer or float. |
-| `fully_diluted_valuation` | Number | Fully diluted valuation of the cryptocurrency. Can be integer or float. |
-| `total_volume` | Number | Total trading volume of the cryptocurrency in the last 24 hours. Can be integer or float. |
-| `high_24h` | Number | Highest price of the cryptocurrency in the last 24 hours. Can be integer or float. |
-| `low_24h` | Number | Lowest price of the cryptocurrency in the last 24 hours. Can be integer or float. |
-| `price_change_24h` | Number | Change in price of the cryptocurrency in the last 24 hours. Can be integer or float. |
-| `price_change_percentage_24h` | Number | Percentage change in price of the cryptocurrency in the last 24 hours. Can be integer or float. |
-| `market_cap_change_24h` | Number | Change in market capitalization of the cryptocurrency in the last 24 hours. Can be integer or float. |
-| `market_cap_change_percentage_24h` | Number | Percentage change in market capitalization of the cryptocurrency in the last 24 hours. Can be integer or float. |
-| `circulating_supply` | Number | Number of coins currently in circulation. Can be integer or float. |
-| `total_supply` | Number | Total number of coins that have been created so far. Can be integer or float. |
-| `max_supply` | Number | Maximum number of coins that will ever exist. Can be integer or float. |
-| `ath` | Number | All-time high price of the cryptocurrency. Can be integer or float. |
-| `ath_change_percentage` | Number | Percentage change from the all-time high price. Can be integer or float. |
-| `ath_date` | String (date-time) | Date and time when the all-time high price was reached. |
-| `atl` | Number | All-time low price of the cryptocurrency. Can be integer or float. |
-| `atl_change_percentage` | Number | Percentage change from the all-time low price. Can be integer or float. |
-| `atl_date` | String (date-time) | Date and time when the all-time low price was reached. |
-| `roi` | Object | A container for showing return on investment data, fields for times, currency, and percentage. (Note: It will return null if no ROI data is available for the asset). |
-| `last_updated` | String (date-time) | Timestamp of the last update for this cryptocurrency's data. |
+| `image` | String | URL of the cryptocurrency's image or logo. |
+| `current_price` | Number | Current market price. |
+| `market_cap` | Number | Total market capitalization. |
+| `market_cap_rank` | Number | Rank by market capitalization. |
+| `fully_diluted_valuation` | Number | Fully diluted valuation. |
+| `total_volume` | Number | Trading volume over the last 24 hours. |
+| `high_24h` | Number | Highest price over the last 24 hours. |
+| `low_24h` | Number | Lowest price over the last 24 hours. |
+| `price_change_24h` | Number | Price change over the last 24 hours. |
+| `price_change_percentage_24h` | Number | Percentage price change over the last 24 hours. |
+| `market_cap_change_24h` | Number | Market cap change over the last 24 hours. |
+| `market_cap_change_percentage_24h` | Number | Percentage market cap change over the last 24 hours. |
+| `circulating_supply` | Number | Coins currently in circulation. |
+| `total_supply` | Number | Total coins created so far. |
+| `max_supply` | Number | Maximum number of coins that will ever exist. |
+| `ath` | Number | All-time high price. |
+| `ath_change_percentage` | Number | Percentage change from the all-time high. |
+| `ath_date` | String (date-time) | Date and time of the all-time high. |
+| `atl` | Number | All-time low price. |
+| `atl_change_percentage` | Number | Percentage change from the all-time low. |
+| `atl_date` | String (date-time) | Date and time of the all-time low. |
+| `roi` | Object | Return-on-investment data (time period, currency, percentage). `null` if unavailable for the asset. |
+| `last_updated` | String (date-time) | Timestamp of the last update. |
 
-## Troubleshooting PowerShell Errors
+*All numeric fields can be returned as either an integer or a float.*
 
-If you encounter a `Cannot bind parameter 'Headers'` error in Windows PowerShell, it is likely due to an alias conflict with the `Invoke-WebRequest` command. PowerShell uses `curl` as an alias for `Invoke-WebRequest`, which has different parameter expectations than the native `curl` binary.
+## Troubleshooting: PowerShell "Cannot bind parameter 'Headers'" error
 
-**Solution:** Use `curl.exe` instead of `curl` to ensure you are calling the native binary directly and avoid the alias conflict. For example:
+PowerShell aliases `curl` to `Invoke-WebRequest`, which takes different parameters than the native `curl` binary. If you hit this error, call `curl.exe` instead of `curl` to bypass the alias:
 
 ```powershell
 curl.exe -Method GET "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin"
